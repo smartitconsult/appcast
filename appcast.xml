@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Smart Mobile Suite</title>
+    <item>
+      <!-- Update these 3 values every release -->
+      <title>Version 2026.02.19</title>
+      <sparkle:shortVersionString>2026.02.19</sparkle:shortVersionString>
+      <sparkle:version>162</sparkle:version>
+
+      <description>
+        &lt;ul&gt;
+          &lt;li&gt;Bug fixes and performance improvements&lt;/li&gt;
+        &lt;/ul&gt;
+      </description>
+      <pubDate>Thu, 19 Feb 2026 14:48:00 +0000</pubDate>
+
+      <!-- iOS: replace with your App Store URL -->
+      <enclosure
+        url="https://apps.apple.com/rw/app/smart-mobile-suite/id6738084297"
+        sparkle:version="162"
+        sparkle:shortVersionString="2026.02.19"
+        sparkle:os="ios"
+        type="application/octet-stream" />
+
+      <!-- Android: replace with your Play Store URL -->
+      <enclosure
+        url="https://play.google.com/store/apps/details?id=com.smartitconsulting.smartmobilesuite"
+        sparkle:version="162"
+        sparkle:shortVersionString="2026.02.19"
+        sparkle:os="android"
+        type="application/vnd.android.package-archive" />
+    </item>
+  </channel>
+</rss>
