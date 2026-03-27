@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0"
+    xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>House In Rwanda App - Appcast</title>
+        
+        <!-- Android Version -->
+        <item>
+            <title>Version 2026.01.21</title>
+            <description>Fixed images duplicates on creating advert</description>
+            <pubDate>Jan, 30th 2026 09:49:00 +0000</pubDate>
+            <enclosure url="https://play.google.com/store/apps/details?id=com.houseinrwanda.houseinrwanda" sparkle:version="2026.01.21" sparkle:os="android" />
+        </item>
+
+        <!-- iOS Version -->
+        <item>
+            <title>Version 2026.01.21</title>
+            <description>Fixed images duplicates on creating advert</description>
+            <pubDate>Jan, 30th 2026 09:49:00 +0000</pubDate>
+            <enclosure url="https://apps.apple.com/us/app/house-in-rwanda/id6478082664" sparkle:version="2026.01.21" sparkle:os="ios" />
+        </item>
+        
+    </channel>
+</rss>
